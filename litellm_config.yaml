@@ -1,0 +1,41 @@
+# litellm proxy configuration
+# Start with: litellm --config litellm_config.yaml --port 4000
+
+general_settings:
+  master_key: "${LITELLM_MASTER_KEY}"
+
+model_list:
+  - model_name: gpt-4o
+    litellm_params:
+      model: openai/gpt-4o
+      api_key: "${OPENAI_API_KEY}"
+
+  - model_name: claude-3.5-sonnet
+    litellm_params:
+      model: anthropic/claude-3-5-sonnet-20241022
+      api_key: "${ANTHROPIC_API_KEY}"
+
+  - model_name: claude-3.5-haiku
+    litellm_params:
+      model: anthropic/claude-3-5-haiku-20241022
+      api_key: "${ANTHROPIC_API_KEY}"
+
+  - model_name: gemini-2.0-flash
+    litellm_params:
+      model: gemini/gemini-2.0-flash
+      api_key: "${GEMINI_API_KEY}"
+
+  - model_name: deepseek-chat
+    litellm_params:
+      model: deepseek/deepseek-chat
+      api_key: "${DEEPSEEK_API_KEY}"
+
+  - model_name: groq-llama
+    litellm_params:
+      model: groq/llama3-70b-8192
+      api_key: "${GROQ_API_KEY}"
+
+litellm_settings:
+  drop_params: true
+  set_verbose: false
+  cache: false

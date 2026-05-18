@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+.Rhistory
+.Rapp.history
+
+# LLM Wiki project data (regenerable from PDFs)
+01_Literature/raw_mineru/
